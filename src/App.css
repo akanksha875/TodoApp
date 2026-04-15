@@ -1,0 +1,32 @@
+input{
+    width:90%;
+    border: 2px rgba(165, 42, 42, 0.492) solid;
+    border-radius: 5px;
+}
+.arow{
+    margin:10px;
+}
+.addrow{
+    margin:15px;
+    padding-right: 50px;   
+}
+
+.abtn{
+    min-width:80px;
+    
+}
+.bbtn{
+    margin-left: 13px;
+}
+.cbtn{
+    margin-right: 100px;
+}
+body{
+    background-image: url("pot.avif");
+    background-size: cover; /*Make the image cover the entire element */
+    background-position: center; /* Center the image */
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    background-attachment: fixed;
+    background-position: bottom;
+}

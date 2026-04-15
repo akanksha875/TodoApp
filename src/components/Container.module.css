@@ -1,0 +1,11 @@
+.con{
+    margin:30px;
+    border: 2px brown solid;
+    border-radius: 25px;
+    width:500px;
+    height: 360px;
+    background-image: url("table.jpg");
+    font-size: 50px;
+    padding-top: 25px;
+    color: rgb(249, 138, 138);
+}
